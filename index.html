@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stock Check | 매장 재고·발주 도우미</title>
+<meta name="claude:search" content="Introduction page for Stock Check, a tool for small food shops where staff enter stock counts and the owner reviews them before ordering. Usage forecasting is in development. Korean and English.">
+<style>
+:root{box-sizing:border-box;--bg:#f3f6f4;--card:#fff;--ink:#14231d;--sub:#52645c;--green:#0d6b4f;--yellow:#ffd545;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a16;--card:#182720;--ink:#eaf3ee;--sub:#a5b9af;--green:#63cfa8}}
+:root[data-theme="dark"]{--bg:#0f1a16;--card:#182720;--ink:#eaf3ee;--sub:#a5b9af;--green:#63cfa8}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+main{max-width:760px;margin:auto;padding:40px 22px 64px}
+h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.18;margin:28px 0 14px;letter-spacing:-.02em}
+h2{font-size:1.35rem;margin:52px 0 12px}
+p,li{color:var(--sub)}
+.status{display:inline-block;background:var(--yellow);color:#14231d;padding:2px 12px;border-radius:4px;font-weight:700}
+.chat{display:grid;gap:12px;margin-top:32px}
+.msg{background:var(--card);padding:16px 20px;border-radius:18px 18px 18px 4px;max-width:88%}
+.msg p{color:var(--ink)}
+.reply{justify-self:end;border:2px solid var(--green);border-radius:18px 18px 4px 18px}
+small{color:var(--sub)}
+ol{padding-left:22px}
+</style>
+</head>
+<body>
+<main>
+<span class="status">In use at our own shop · 직접 운영 매장에서 사용 중</span>
+<h1>Stock checks and ordering for small food shops</h1>
+<p>In a small shop, the owner handles counting, stock and orders alone. Stock Check lets staff enter counts so the owner can review them before ordering.</p>
+<p lang="ko">직원이 재고를 입력하면 사장이 발주 전에 확인하는 작은 매장용 도구입니다.</p>
+
+<h2>Working today · 지금 되는 것</h2>
+<ol>
+<li>Staff enter stock counts on a web page.<br><span lang="ko">직원이 웹페이지에서 재고를 입력합니다.</span></li>
+<li>Counts are saved to a spreadsheet.<br><span lang="ko">입력한 수량이 시트에 저장됩니다.</span></li>
+<li>The owner checks them on a separate screen before ordering.<br><span lang="ko">사장은 전용 화면에서 확인하고 발주합니다.</span></li>
+</ol>
+
+<h2>In development · 개발 중</h2>
+<p>Usage by ingredient and by part of the week, compared with the previous week, and order estimates based on stock and order records.</p>
+<p lang="ko">재료별·요일 구간별 사용량을 전주와 비교하고, 재고와 발주 기록으로 발주 예상치를 만드는 기능입니다.</p>
+
+<h2>Planned technology</h2>
+<p>We plan to move data processing to AWS, using AWS Lambda and a database such as Amazon DynamoDB.</p>
+</main>
+</body>
+</html>
